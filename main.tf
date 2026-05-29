@@ -11,7 +11,7 @@ module "compute" {
   instance_name = "demo-vm"
   zone          = var.zone
   network       = module.network.vpc_id
-  subnet        = module.network.vpc_id
+  subnet        = module.network.subnet_id
 }
 
 module "storage" {
